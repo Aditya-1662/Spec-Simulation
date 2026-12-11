@@ -1,0 +1,248 @@
+"""Rule-based eyewear recommendation mapping for each face shape."""
+
+RECOMMENDATIONS = {
+    "Oval": [
+        {
+            "rank": 1,
+            "suitability_score": 97,
+            "name": "Rectangle",
+            "reason": "Structured angles add subtle definition while complementing balanced oval proportions.",
+            "asset": "/static/frames/rectangle.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 94,
+            "name": "Wayfarer",
+            "reason": "Classic slightly tapered rims maintain natural symmetry without overwhelming features.",
+            "asset": "/static/frames/wayfarer.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 91,
+            "name": "Aviator",
+            "reason": "Teardrop contours echo naturally balanced facial symmetry and cheekbone width.",
+            "asset": "/static/frames/aviator.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 88,
+            "name": "Clubmaster",
+            "reason": "Defined browline adds smart upper-face contrast while keeping lower proportions open.",
+            "asset": "/static/frames/clubmaster.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 85,
+            "name": "Navigator",
+            "reason": "Double-bridge rectangular silhouette brings a modern, structured edge to oval faces.",
+            "asset": "/static/frames/navigator.svg",
+        },
+    ],
+    "Round": [
+        {
+            "rank": 1,
+            "suitability_score": 96,
+            "name": "Rectangle",
+            "reason": "Crisp horizontal lines add structure and visually elongate softer, fuller facial contours.",
+            "asset": "/static/frames/rectangle.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 93,
+            "name": "Square",
+            "reason": "Defined corners create strong visual contrast against fuller cheeks and rounded curves.",
+            "asset": "/static/frames/square.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 89,
+            "name": "Navigator",
+            "reason": "Tall squared lenses with a double bridge sharpen soft jawlines and add vertical structure.",
+            "asset": "/static/frames/navigator.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 86,
+            "name": "Geometric",
+            "reason": "Distinctive angular edges bring sharpness and balanced definition to round cheeks.",
+            "asset": "/static/frames/geometric.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 82,
+            "name": "Wayfarer",
+            "reason": "Slightly angled temples lift the upper face and slim down mid-face fullness.",
+            "asset": "/static/frames/wayfarer.svg",
+        },
+    ],
+    "Square": [
+        {
+            "rank": 1,
+            "suitability_score": 96,
+            "name": "Round",
+            "reason": "Curved rims soften strong jaw angles and balance a structured, wide forehead.",
+            "asset": "/static/frames/round.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 93,
+            "name": "Oval",
+            "reason": "Gentle, rounded edges offset angular features with a smoother, softer profile.",
+            "asset": "/static/frames/oval.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 89,
+            "name": "Aviator",
+            "reason": "Sweeping lower curves contrast nicely with a defined jawline and broad cheekbones.",
+            "asset": "/static/frames/aviator.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 85,
+            "name": "Hexagonal",
+            "reason": "Softly faceted edges break up rigid jawlines while keeping a contemporary look.",
+            "asset": "/static/frames/hexagonal.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 81,
+            "name": "Cat Eye",
+            "reason": "Upswept outer corners draw attention upward and soften a boxy lower face.",
+            "asset": "/static/frames/cat-eye.svg",
+        },
+    ],
+    "Heart": [
+        {
+            "rank": 1,
+            "suitability_score": 95,
+            "name": "Round",
+            "reason": "Balanced circular rims soften a wider upper face and complement a narrower chin.",
+            "asset": "/static/frames/round.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 92,
+            "name": "Oval",
+            "reason": "Smooth proportions draw focus toward the eyes and harmonize lower-face taper.",
+            "asset": "/static/frames/oval.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 88,
+            "name": "Rimless",
+            "reason": "Lightweight, minimal edges avoid adding extra visual weight to a broader forehead.",
+            "asset": "/static/frames/rimless.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 84,
+            "name": "Aviator",
+            "reason": "Wider lower-lens volume balances a narrow chin and high cheekbones.",
+            "asset": "/static/frames/aviator.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 80,
+            "name": "Hexagonal",
+            "reason": "Delicate thin-metal geometry keeps the brow light while framing the eyes.",
+            "asset": "/static/frames/hexagonal.svg",
+        },
+    ],
+    "Diamond": [
+        {
+            "rank": 1,
+            "suitability_score": 96,
+            "name": "Oval",
+            "reason": "Soft curves balance prominent cheekbones and complement a narrower brow and chin.",
+            "asset": "/static/frames/oval.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 93,
+            "name": "Cat Eye",
+            "reason": "Upswept upper corners highlight the eyes and add flattering width to the brow line.",
+            "asset": "/static/frames/cat-eye.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 90,
+            "name": "Browline",
+            "reason": "Accentuated upper rims add visual width to a narrower forehead and temples.",
+            "asset": "/static/frames/browline.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 86,
+            "name": "Clubmaster",
+            "reason": "Bold top-bar styling draws attention upward to balance high cheekbones.",
+            "asset": "/static/frames/clubmaster.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 82,
+            "name": "Rimless",
+            "reason": "Minimalist silhouette showcases natural cheekbone structure without crowding.",
+            "asset": "/static/frames/rimless.svg",
+        },
+    ],
+    "Oblong": [
+        {
+            "rank": 1,
+            "suitability_score": 96,
+            "name": "Oversized",
+            "reason": "Taller frame depth breaks up vertical length and adds essential horizontal balance.",
+            "asset": "/static/frames/oversized.svg",
+        },
+        {
+            "rank": 2,
+            "suitability_score": 92,
+            "name": "Square",
+            "reason": "Bold, taller proportions create the appearance of added facial width.",
+            "asset": "/static/frames/square.svg",
+        },
+        {
+            "rank": 3,
+            "suitability_score": 89,
+            "name": "Wayfarer",
+            "reason": "Substantial temples and balanced depth complement an elongated profile.",
+            "asset": "/static/frames/wayfarer.svg",
+        },
+        {
+            "rank": 4,
+            "suitability_score": 85,
+            "name": "Navigator",
+            "reason": "Deep lenses and a strong brow bar shorten perceived face length.",
+            "asset": "/static/frames/navigator.svg",
+        },
+        {
+            "rank": 5,
+            "suitability_score": 81,
+            "name": "Clubmaster",
+            "reason": "Wide upper-rim presence adds horizontal emphasis across the temples.",
+            "asset": "/static/frames/clubmaster.svg",
+        },
+    ],
+}
+
+ALL_FRAMES = [
+    {"name": "Rectangle", "asset": "/static/frames/rectangle.svg"},
+    {"name": "Square", "asset": "/static/frames/square.svg"},
+    {"name": "Round", "asset": "/static/frames/round.svg"},
+    {"name": "Oval", "asset": "/static/frames/oval.svg"},
+    {"name": "Aviator", "asset": "/static/frames/aviator.svg"},
+    {"name": "Wayfarer", "asset": "/static/frames/wayfarer.svg"},
+    {"name": "Geometric", "asset": "/static/frames/geometric.svg"},
+    {"name": "Rimless", "asset": "/static/frames/rimless.svg"},
+    {"name": "Cat Eye", "asset": "/static/frames/cat-eye.svg"},
+    {"name": "Browline", "asset": "/static/frames/browline.svg"},
+    {"name": "Oversized", "asset": "/static/frames/oversized.svg"},
+    {"name": "Clubmaster", "asset": "/static/frames/clubmaster.svg"},
+    {"name": "Navigator", "asset": "/static/frames/navigator.svg"},
+    {"name": "Hexagonal", "asset": "/static/frames/hexagonal.svg"},
+]
+
+
+def get_recommendations(face_shape: str) -> list[dict]:
+    """Return the three recommended frame styles for a given face shape."""
+    return RECOMMENDATIONS.get(face_shape, RECOMMENDATIONS["Oval"])
